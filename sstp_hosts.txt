@@ -1,116 +1,91 @@
 # ====================================================================
 # VPN Gate SSTP Hosts - grouped by country
-# Generated : 2026-12-25 00:59 UTC
-# Tested    : 274   Live: 90   Dead: 184
+# Generated : 2026-12-26 01:08 UTC
+# Tested    : 276   Live: 77   Dead: 199
 # Method    : Real SSTP connection test (sstp-client), country detected via tunnel egress IP
 # ====================================================================
 
-=== Japan (JP) - 62 servers ===
+=== Japan (JP) - 56 servers ===
 2i6.opengw.net:443
+kanratown.opengw.net:992
 laud.opengw.net:443
 opengw.opengw.net:443
-public-vpn-102.opengw.net
-public-vpn-104.opengw.net
+public-vpn-100.opengw.net
 public-vpn-105.opengw.net
-public-vpn-111.opengw.net
-public-vpn-120.opengw.net
-public-vpn-123.opengw.net
-public-vpn-129.opengw.net
+public-vpn-113.opengw.net
+public-vpn-117.opengw.net
+public-vpn-133.opengw.net
 public-vpn-136.opengw.net
 public-vpn-138.opengw.net
+public-vpn-139.opengw.net
+public-vpn-142.opengw.net
+public-vpn-154.opengw.net
 public-vpn-155.opengw.net
+public-vpn-158.opengw.net
 public-vpn-161.opengw.net
 public-vpn-163.opengw.net
 public-vpn-165.opengw.net
-public-vpn-194.opengw.net
+public-vpn-183.opengw.net
+public-vpn-187.opengw.net
 public-vpn-196.opengw.net
-public-vpn-199.opengw.net
 public-vpn-202.opengw.net
 public-vpn-204.opengw.net
-public-vpn-207.opengw.net
-public-vpn-210.opengw.net
+public-vpn-206.opengw.net
 public-vpn-211.opengw.net
 public-vpn-218.opengw.net
-public-vpn-220.opengw.net
-public-vpn-222.opengw.net
-public-vpn-223.opengw.net
+public-vpn-225.opengw.net
+public-vpn-235.opengw.net
+public-vpn-236.opengw.net
+public-vpn-238.opengw.net
 public-vpn-239.opengw.net
 public-vpn-242.opengw.net
-public-vpn-251.opengw.net
-public-vpn-253.opengw.net
-public-vpn-261.opengw.net
+public-vpn-258.opengw.net
+public-vpn-259.opengw.net
+public-vpn-38.opengw.net
+public-vpn-42.opengw.net
 public-vpn-46.opengw.net
-public-vpn-49.opengw.net
-public-vpn-51.opengw.net
 public-vpn-52.opengw.net
-public-vpn-55.opengw.net
+public-vpn-57.opengw.net
 public-vpn-66.opengw.net
 public-vpn-67.opengw.net
-public-vpn-76.opengw.net
-public-vpn-79.opengw.net
 public-vpn-85.opengw.net
-public-vpn-88.opengw.net
-public-vpn-97.opengw.net
-vpn105075797.opengw.net:1890
-vpn110639311.opengw.net:1764
-vpn146183221.opengw.net:1968
-vpn225306834.opengw.net:1935
-vpn291090802.opengw.net:1878
-vpn329987705.opengw.net:1483
-vpn334775606.opengw.net:1215
-vpn356607128.opengw.net:1617
-vpn388072280.opengw.net:1336
-vpn394007501.opengw.net:1903
-vpn468833361.opengw.net:1259
-vpn475680815.opengw.net:1376
-vpn484862665.opengw.net:995
-vpn673622597.opengw.net:1592
-vpn683539447.opengw.net:1549
+public-vpn-90.opengw.net
+public-vpn-95.opengw.net
+vpn106236784.opengw.net:1475
+vpn144452604.opengw.net:1758
+vpn217455709.opengw.net:1428
+vpn310993318.opengw.net:1242
+vpn387705421.opengw.net:1956
+vpn413896691.opengw.net:1472
+vpn473388778.opengw.net:1889
+vpn665363301.opengw.net:1838
+vpn761093832.opengw.net:1958
+vpn893937270.opengw.net:1442
 vpn923521013.opengw.net:1735
-vpn928190785.opengw.net:1284
 
-=== South Korea (KR) - 20 servers ===
-vpn128013158.opengw.net:1594
-vpn145650529.opengw.net:1394
-vpn151336198.opengw.net:1716
-vpn186450330.opengw.net:1711
-vpn189346831.opengw.net:1737
-vpn197312827.opengw.net:1648
-vpn215791012.opengw.net:1274
-vpn250004179.opengw.net:1578
-vpn309937355.opengw.net:995
-vpn343930795.opengw.net:1454
-vpn559361417.opengw.net:995
-vpn573567832.opengw.net:1410
-vpn652408428.opengw.net:1267
-vpn676945411.opengw.net:1236
-vpn730239535.opengw.net:995
-vpn780412633.opengw.net:1232
-vpn802629635.opengw.net:1878
-vpn841245340.opengw.net:995
-vpn867088117.opengw.net:1598
-vpn951967643.opengw.net:1633
+=== South Korea (KR) - 17 servers ===
+vpn145379527.opengw.net:995
+vpn208553454.opengw.net:995
+vpn384078174.opengw.net:995
+vpn416596627.opengw.net:995
+vpn429144366.opengw.net:1780
+vpn436609176.opengw.net:995
+vpn441293240.opengw.net:1471
+vpn473637404.opengw.net:995
+vpn610721549.opengw.net:1375
+vpn635897011.opengw.net:995
+vpn671762970.opengw.net:995
+vpn749088649.opengw.net:995
+vpn768409895.opengw.net:995
+vpn833192079.opengw.net:995
+vpn890613352.opengw.net:995
+vpn978276959.opengw.net:1969
+vpn992704617.opengw.net:995
 
-=== Argentina (AR) - 1 servers ===
-vpn674623436.opengw.net:1409
-
-=== Canada (CA) - 1 servers ===
-vpn217360140.opengw.net:1823
-
-=== Grenada (GD) - 1 servers ===
-diamondgnd.opengw.net:443
+=== United States (US) - 3 servers ===
+vpn199996561.opengw.net:1417
+vpn543962200.opengw.net:995
+vpn742762483.opengw.net:1871
 
 === Croatia (HR) - 1 servers ===
 vpn981204829.opengw.net:443
-
-=== Norway (NO) - 1 servers ===
-vpn239866555.opengw.net:1843
-
-=== Thailand (TH) - 1 servers ===
-vpn515969624.opengw.net:1562
-
-=== United States (US) - 1 servers ===
-vpn810885209.opengw.net:1564
-
-=== Vietnam (VN) - 1 servers ===
-vpn717907557.opengw.net:1561
