@@ -1,97 +1,83 @@
 # ====================================================================
 # VPN Gate SSTP Hosts - grouped by country
-# Generated : 2026-12-27 01:05 UTC
-# Tested    : 273   Live: 79   Dead: 194
+# Generated : 2026-12-28 01:10 UTC
+# Tested    : 265   Live: 69   Dead: 196
 # Method    : Real SSTP connection test (sstp-client), country detected via tunnel egress IP
 # ====================================================================
 
-=== Japan (JP) - 52 servers ===
+=== Japan (JP) - 48 servers ===
 2i6.opengw.net:443
-laud.opengw.net:443
 opengw.opengw.net:443
-public-vpn-102.opengw.net
+public-vpn-100.opengw.net
 public-vpn-104.opengw.net
-public-vpn-111.opengw.net
-public-vpn-114.opengw.net
-public-vpn-117.opengw.net
-public-vpn-122.opengw.net
-public-vpn-133.opengw.net
-public-vpn-135.opengw.net
+public-vpn-124.opengw.net
+public-vpn-132.opengw.net
 public-vpn-138.opengw.net
-public-vpn-156.opengw.net
-public-vpn-164.opengw.net
-public-vpn-194.opengw.net
-public-vpn-197.opengw.net
-public-vpn-198.opengw.net
-public-vpn-201.opengw.net
-public-vpn-202.opengw.net
+public-vpn-146.opengw.net
+public-vpn-151.opengw.net
+public-vpn-154.opengw.net
+public-vpn-184.opengw.net
+public-vpn-196.opengw.net
+public-vpn-203.opengw.net
+public-vpn-204.opengw.net
 public-vpn-213.opengw.net
+public-vpn-216.opengw.net
 public-vpn-219.opengw.net
-public-vpn-225.opengw.net
-public-vpn-226.opengw.net
+public-vpn-228.opengw.net
 public-vpn-232.opengw.net
-public-vpn-233.opengw.net
-public-vpn-238.opengw.net
-public-vpn-242.opengw.net
-public-vpn-261.opengw.net
-public-vpn-39.opengw.net
+public-vpn-237.opengw.net
+public-vpn-240.opengw.net
+public-vpn-255.opengw.net
+public-vpn-40.opengw.net
 public-vpn-41.opengw.net
-public-vpn-57.opengw.net
-public-vpn-58.opengw.net
-public-vpn-65.opengw.net
-public-vpn-68.opengw.net
-public-vpn-76.opengw.net
+public-vpn-45.opengw.net
+public-vpn-55.opengw.net
+public-vpn-61.opengw.net
+public-vpn-79.opengw.net
 public-vpn-85.opengw.net
 public-vpn-94.opengw.net
-public-vpn-97.opengw.net
-vpn226881679.opengw.net:1246
-vpn227553496.opengw.net:1905
-vpn350871054.opengw.net:1592
-vpn389621244.opengw.net:1338
-vpn509369109.opengw.net:1602
-vpn550964176.opengw.net:995
+vpn133692637.opengw.net:1451
+vpn193195706.opengw.net:995
+vpn276125591.opengw.net:1756
+vpn457280923.opengw.net:1969
+vpn468833361.opengw.net:1259
+vpn475680815.opengw.net:1376
+vpn586698509.opengw.net:1315
+vpn587729045.opengw.net:1871
+vpn600850896.opengw.net:1508
+vpn604676767.opengw.net:1463
 vpn619352566.opengw.net:1498
-vpn634383280.opengw.net:1948
-vpn705687526.opengw.net:1932
-vpn710141337.opengw.net:1289
 vpn721529125.opengw.net:1896
-vpn897910605.opengw.net:1290
-vpn905524612.opengw.net:1717
-vpn965634273.opengw.net:1702
+vpn755967672.opengw.net:1731
+vpn761093832.opengw.net:1958
+vpn817586559.opengw.net:1580
+vpn819073110.opengw.net:1460
+vpn843795415.opengw.net:1991
+vpn951635375.opengw.net:1228
 
-=== South Korea (KR) - 16 servers ===
-vpn150040016.opengw.net:1680
-vpn157412522.opengw.net:1821
-vpn206750735.opengw.net:995
-vpn209711346.opengw.net:1243
-vpn283902592.opengw.net:995
-vpn370281524.opengw.net:1307
-vpn409038949.opengw.net:1768
-vpn427063416.opengw.net:1453
-vpn458234029.opengw.net:1377
-vpn516688687.opengw.net:1823
-vpn517964018.opengw.net:1323
-vpn611780108.opengw.net:1992
-vpn627806105.opengw.net:995
-vpn703603871.opengw.net:1272
-vpn710136103.opengw.net:995
-vpn974793023.opengw.net:995
+=== South Korea (KR) - 17 servers ===
+vpn109989237.opengw.net:995
+vpn215791012.opengw.net:1274
+vpn340919201.opengw.net:995
+vpn379678640.opengw.net:1371
+vpn443120459.opengw.net:1714
+vpn603192043.opengw.net:1410
+vpn630232793.opengw.net:1278
+vpn730029551.opengw.net:995
+vpn730203756.opengw.net:995
+vpn732341338.opengw.net:1831
+vpn737724616.opengw.net:1685
+vpn780884596.opengw.net:995
+vpn789825960.opengw.net:995
+vpn820941839.opengw.net:1491
+vpn934987136.opengw.net:1403
+vpn989441931.opengw.net:1280
+vpn989831977.opengw.net:995
 
-=== United States (US) - 8 servers ===
-public-vpn-152.opengw.net
-public-vpn-199.opengw.net
-public-vpn-217.opengw.net
-public-vpn-75.opengw.net
-public-vpn-79.opengw.net
-public-vpn-81.opengw.net
-vpn287120831.opengw.net:1797
-vpn538168028.opengw.net:443
+=== United States (US) - 3 servers ===
+vpn517069520.opengw.net:1548
+vpn718892088.opengw.net:1590
+vpn742762483.opengw.net:1871
 
-=== Brazil (BR) - 1 servers ===
-vpn670186272.opengw.net:1477
-
-=== Greece (GR) - 1 servers ===
-vpn295596292.opengw.net:1414
-
-=== Venezuela (VE) - 1 servers ===
-vpn589121690.opengw.net:995
+=== Vietnam (VN) - 1 servers ===
+vpn982262633.opengw.net:1296
